@@ -1,6 +1,11 @@
-# 🚀 TakeUForward POTD Solutions
 
-Daily **Problem of the Day (POTD)** solutions from **TakeUForward**, written in **C++**, **Python**, and **Java** as part of my regular Data Structures & Algorithms practice.
+<h1 align="center">🚀 TakeUForward POTD Solutions</h1>
+
+<p align="center">
+  Daily Problem of the Day solutions from
+  <a href="https://takeuforward.org/">TakeUForward</a>,
+  implemented in C++, Python, and Java as part of my DSA journey.
+</p>
 
 <p align="center">
   <a href="https://takeuforward.org/profile/shriram_02">
@@ -11,51 +16,99 @@ Daily **Problem of the Day (POTD)** solutions from **TakeUForward**, written in 
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 </p>
 
----
+<hr>
 
-## 📌 Overview
+<h2>📌 About This Repository</h2>
 
-This repository is a structured, day-by-day record of my POTD solutions, built to strengthen problem-solving and write clean, efficient code through consistent practice.
+<p>
+  This repository is a day-by-day collection of my TakeUForward POTD solutions.
+  It focuses on strengthening Data Structures and Algorithms fundamentals,
+  improving problem-solving skills, and writing clean and efficient code.
+</p>
 
-- **Focus:** Data Structures & Algorithms fundamentals and problem-solving patterns
-- **Organization:** One folder per day, easy to browse and revisit
-- **Approach:** Clean, readable solutions, with alternate-language implementations where practiced
+<h3>Objectives</h3>
 
-## 🛠️ Languages
+<ul>
+  <li>Strengthen Data Structures and Algorithms fundamentals.</li>
+  <li>Practice different problem-solving approaches and patterns.</li>
+  <li>Improve coding efficiency across multiple programming languages.</li>
+  <li>Maintain a consistent record of daily progress.</li>
+</ul>
 
-| Language   | Usage                              |
-|------------|------------------------------------|
-| **C++**    | Primary problem-solving language   |
-| **Python** | Alternative solutions and practice |
-| **Java**   | Additional problem-solving practice|
+<hr>
 
-## 📂 Repository Structure
+<h2>🛠️ Languages Used</h2>
 
-```text
+<table>
+  <thead>
+    <tr>
+      <th>Language</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>C++</strong></td>
+      <td>Primary problem-solving language</td>
+    </tr>
+    <tr>
+      <td><strong>Python</strong></td>
+      <td>Alternative implementations and practice</td>
+    </tr>
+    <tr>
+      <td><strong>Java</strong></td>
+      <td>Additional DSA practice</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<h2>📂 Repository Structure</h2>
+
+<pre>
 TakeUForward-POTD/
+│
 ├── Day-01/
 ├── Day-02/
 ├── Day-03/
 ├── ...
+│
 └── README.md
-```
+</pre>
 
-Each `Day-*` folder contains the solution(s) for that day's POTD.
+<p>
+  Each <code>Day-*</code> folder contains the corresponding POTD
+  solution files in the languages practiced.
+</p>
 
-## 📈 Progress
+<hr>
 
-I update this repository regularly as I work through new DSA concepts and problem-solving patterns.
+<h2>📈 Progress &amp; Consistency</h2>
 
-### 🐍 Contribution Activity
+<p>
+  I regularly update this repository as I solve new problems,
+  explore different approaches, and improve my understanding of DSA.
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shriram-02/shriram-02/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shriram-02/shriram-02/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/shriram-02/shriram-02/output/github-contribution-grid-snake.svg">
-</picture>
-
----
+<h3>🐍 GitHub Contribution Activity</h3>
 
 <p align="center">
-  <i>Learning every day. Solving every day. Improving every day.</i>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/shriram-02/shriram-02/output/github-contribution-grid-snake-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/shriram-02/shriram-02/output/github-contribution-grid-snake.svg">
+    <img
+      src="https://raw.githubusercontent.com/shriram-02/shriram-02/output/github-contribution-grid-snake.svg"
+      alt="GitHub Contribution Snake Animation">
+  </picture>
+</p>
+
+<hr>
+
+<p align="center">
+  <i>One problem at a time. One step closer to mastery.</i>
 </p>
