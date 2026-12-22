@@ -1,49 +1,71 @@
-class Trie:
+class Trie {
+    struct Node {
+        Node* links[26] = {};
+        int prefixCount = 0;
+        int wordCount = 0;
+    };
 
-    def __init__(self):
-        self.children = {}
-        self.end = 0
-        self.prefix = 0
+    Node* root;
 
-    def insert(self, word):
-        node = self
+public:
+    Trie() {
+        root = new Node();
+    }
 
-        for ch in word:
-            if ch not in node.children:
-                node.children[ch] = Trie()
+    void insert(string word) {
+        Node* node = root;
 
-            node = node.children[ch]
-            node.prefix += 1
+        for (char ch : word) {
+            int idx = ch - 'a';
 
-        node.end += 1
+            if (!node->links[idx])
+                node->links[idx] = new Node();
 
-    def countWordsEqualTo(self, word):
-        node = self
+            node = node->links[idx];
+            node->prefixCount++;
+        }
 
-        for ch in word:
-            if ch not in node.children:
-                return 0
+        node->wordCount++;
+    }
 
-            node = node.children[ch]
+    int countWordsEqualTo(string word) {
+        Node* node = root;
 
-        return node.end
+        for (char ch : word) {
+            int idx = ch - 'a';
 
-    def countWordsStartingWith(self, prefix):
-        node = self
+            if (!node->links[idx])
+                return 0;
 
-        for ch in prefix:
-            if ch not in node.children:
-                return 0
+            node = node->links[idx];
+        }
 
-            node = node.children[ch]
+        return node->wordCount;
+    }
 
-        return node.prefix
+    int countWordsStartingWith(string prefix) {
+        Node* node = root;
 
-    def erase(self, word):
-        node = self
+        for (char ch : prefix) {
+            int idx = ch - 'a';
 
-        for ch in word:
-            node = node.children[ch]
-            node.prefix -= 1
+            if (!node->links[idx])
+                return 0;
 
-        node.end -= 1
+            node = node->links[idx];
+        }
+
+        return node->prefixCount;
+    }
+
+    void erase(string word) {
+        Node* node = root;
+        node->wordCount--;
+
+        for (char ch : word) {
+            int idx = ch - 'a';
+            node = node->links[idx];
+            node->prefixCount--;
+        }
+    }
+};
